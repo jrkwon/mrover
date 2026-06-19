@@ -1,0 +1,6 @@
+vehicle_ctrl:
+  ros__parameters:
+    arm_button: 7
+    disarm_button: 6
+    offboard_button: 0
+    manual_button: 1

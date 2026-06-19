@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dds>
+  <participant>
+    <domainId>10</domainId>  <!-- Change domain ID here -->
+    <rtps>
+    </rtps>
+  </participant>
+</dds>

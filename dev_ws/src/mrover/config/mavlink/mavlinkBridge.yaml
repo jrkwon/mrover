@@ -1,0 +1,19 @@
+mavproxy_bridge:
+  ros__parameters:
+    mavlink_serial: true
+    mavlink_udp_address: "127.0.0.1"
+    mavlink_udp_port: 14550
+    mavlink_serial_port: "/dev/ttyACM0"
+    mavlink_serial_baud: 921600
+    mavlink_rate: 250.0
+    min_value: -1
+    max_value: 1
+
+vehicle_ctrl:
+  ros__parameters:
+    arm_button: 7
+    disarm_button: 6
+    offboard_button: 0
+    manual_button: 1
+
+

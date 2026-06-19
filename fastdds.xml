@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profiles xmlns="http://www.eprosima.com">
+    <participant profile_name="default" is_default_profile="true">
+    <domainId>10</domainId>  <!-- Or the same custom domain ID -->
+        <rtps>
+            
+            <builtin>
+                <initialPeersList>
+                    <locator>
+                        <udpv4>
+                            <address>141.215.208.63</address>  <!-- Replace with the IP address of the second computer -->
+                            <!-- <port>14550</port>               -->
+                        </udpv4>
+                    </locator>
+                    <locator>
+                        <udpv4>
+                            <address>141.215.211.243</address>  <!-- IP of the first computer -->
+                            <!-- <port>14550</port> -->
+                        </udpv4>
+                    </locator>
+                </initialPeersList>
+            </builtin>
+        </rtps>
+    </participant>
+</profiles>

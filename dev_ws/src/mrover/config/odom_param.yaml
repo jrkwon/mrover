@@ -1,0 +1,14 @@
+odometry:
+  ros__parameters:
+    odometry_rate: 10.0
+    publish_tf: true
+    odom_topic: "/wheel/odometry"
+    frame_id: "odom"
+    child_frame_id: "base_link"
+    wheel_base: 0.8636
+    tick_per_revolution: 16
+    wheel_circumference: 0.9187
+    steering_scaling: 0.000314
+    steering_offset: 0.0
+    thrust_scaling: 1.0
+    thrust_offset: 0.0

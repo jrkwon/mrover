@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <gazebo>
+        <plugin name="skid_steer_drive_controller"  filename="libgazebo_ros_diff_drive.so">
+
+           <!-- Number of wheel pairs -->
+            <num_wheel_pairs>2</num_wheel_pairs>
+
+            <!-- back Wheel Information -->
+            <left_joint>rear-left-wheel</left_joint>
+            <right_joint>rear-right-wheel</right_joint>
+
+            <!-- front Wheel Information -->
+            <left_joint>front-left-wheel</left_joint>
+            <right_joint>front-right-wheel</right_joint>
+
+            <!-- kinematics -->
+            <wheel_separation>${chassis_width}</wheel_separation>
+            <wheel_separation>${chassis_width}</wheel_separation>
+            
+            <wheel_diameter>${2 * wheel_radius}</wheel_diameter>
+            <wheel_diameter>${2 * wheel_radius}</wheel_diameter>
+
+
+            <!-- Limits -->
+            <max_wheel_torque>200</max_wheel_torque>
+            <max_wheel_acceleration>20.0</max_wheel_acceleration>
+
+            
+            <!-- Output -->
+            <odometry_frame>odom</odometry_frame>
+            <robot_base_frame>base_link</robot_base_frame>
+
+            <publish_odom>true</publish_odom>
+            <publish_odom_tf>true</publish_odom_tf>
+            <publish_wheel_tf>true</publish_wheel_tf>
+
+        </plugin>
+    </gazebo>
+
+
+</robot>

@@ -1,0 +1,17 @@
+vel_ctrl:
+  ros__parameters:
+    manual_control_rate: 220.0
+    twist_topic: "/cmd_vel_mrover"
+    wheel_base: 1.02
+    tick_per_revolution: 16
+    wheel_circumference: 0.274
+    steering_scaling: 0.000314
+    steering_offset: 0.0
+    thrust_scaling: 1.0
+    thrust_offset: 0.0
+    pid_loop_rate: 10.0
+    throttle_pid_kp: 0.01
+    throttle_pid_ki: 0.015
+    throttle_pid_kd: 0.001
+    throttle_pid_lim: 1.0
+    max_speed: 2.0  # New parameter for maximum speed
